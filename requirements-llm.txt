@@ -83,7 +83,7 @@ cuda-pathfinder==1.5.4
     # via cuda-bindings
 cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2
     # via torch
-dacite==1.9.2
+dacite==1.9.3
     # via -r requirements.txt
 datasets==3.6.0
     # via garak

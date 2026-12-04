@@ -201,7 +201,7 @@ httplib2==0.32.0
     # via
     #   google-api-python-client
     #   google-auth-httplib2
-httpx==0.28.1
+httpx==0.29.0
     # via
     #   cohere
     #   huggingface-hub

@@ -685,7 +685,7 @@ zipp==3.23.1
     # via importlib-metadata
 zope-interface==8.4
     # via datetime
-zstandard==0.25.0
+zstandard==0.26.0
     # via langsmith
 
 # The following packages are considered to be unsafe in a requirements file:

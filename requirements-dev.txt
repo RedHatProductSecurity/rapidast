@@ -81,7 +81,7 @@ google-crc32c==1.8.0
     #   -r requirements.txt
     #   google-cloud-storage
     #   google-resumable-media
-google-re2==1.1.20251105
+google-re2==1.1.20261208
     # via
     #   -r requirements.txt
     #   cel-python

@@ -583,7 +583,7 @@ tiktoken==0.12.0
     # via
     #   garak
     #   litellm
-tokenizers==0.22.2
+tokenizers==1.0.0
     # via
     #   cohere
     #   litellm
